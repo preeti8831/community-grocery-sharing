@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Grocery Sharing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🥬 Community Grocery Sharing</h1>
+    <p>Share More, Waste Less, Help Your Neighbours!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#household">My Household</a>
+    <a href="#sharing">Community Sharing</a>
+    <a href="#shopping">Shopping List</a>
+</nav>
+
+<section id="home" class="welcome">
+    <h2>Welcome to Our Community!</h2>
+    <p>Connect with nearby families and share extra groceries.</p>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h2 id="groceryCount">0</h2>
+            <p>Household Groceries</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="shareCount">0</h2>
+            <p>Shared Items</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="requestCount">0</h2>
+            <p>Requests</p>
+        </div>
+    </div>
+</section>
+
+<section id="household" class="container">
+    <h2>🏠 My Household</h2>
+
+    <form id="groceryForm">
+        <input type="text" id="groceryName" placeholder="Grocery name" required>
+        <input type="text" id="groceryQuantity" placeholder="Quantity (e.g. 2 kg)" required>
+
+        <select id="groceryCategory" required>
+            <option value="">Select Category</option>
+            <option>Grains</option>
+            <option>Vegetables</option>
+            <option>Fruits</option>
+            <option>Dairy</option>
+            <option>Snacks</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Add Grocery</button>
+    </form>
+
+    <div id="groceryList" class="cards"></div>
+</section>
+
+<section id="sharing" class="container">
+    <h2>🤝 Community Sharing</h2>
+
+    <form id="shareForm">
+        <input type="text" id="shareName" placeholder="Item name" required>
+        <input type="text" id="shareQuantity" placeholder="Quantity" required>
+        <input type="text" id="shareLocation" placeholder="Pickup location" required>
+        <button type="submit">Share Item</button>
+    </form>
+
+    <div id="shareList" class="cards"></div>
+</section>
+
+<section id="shopping" class="container">
+    <h2>🛒 Community Shopping List</h2>
+
+    <form id="shoppingForm">
+        <input type="text" id="shoppingName" placeholder="Needed grocery" required>
+        <input type="text" id="shoppingHousehold" placeholder="Household name" required>
+        <button type="submit">Add to Shopping List</button>
+    </form>
+
+    <div id="shoppingList" class="cards"></div>
+</section>
+
+<footer>
+    <p>Community Grocery Sharing System | Share More, Waste Less ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "groceries": [
+    {
+      "id": "1796562290042",
+      "name": "rice",
+      "quantity": "2kg",
+      "category": "Grains"
+    }
+  ],
+  "shares": [],
+  "requests": [],
+  "shoppingList": [
+    {
+      "id": "1796562374961",
+      "name": "biscuit",
+      "household": "preeti"
+    },
+    {
+      "id": "1796562927019",
+      "name": "milk",
+      "household": "family b"
+    }
+  ]
+}
